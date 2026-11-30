@@ -1,0 +1,58 @@
+{
+  "Plastic": {
+    "name": "Plastic",
+    "examples": "PET bottles, food containers, and some packaging",
+    "preparation": "Empty and rinse containers where practical. Keep hazardous chemical containers separate.",
+    "disposal": "Use the local plastic-recycling collection only for accepted resin types and clean items. Do not assume every plastic wrapper is recyclable.",
+    "recycling": "Accepted plastics may be sorted, shredded, washed, and processed into flakes or pellets.",
+    "impact": "Mismanaged plastic can persist in the environment and fragment into microplastics."
+  },
+  "Paper": {
+    "name": "Paper",
+    "examples": "Newspapers, office paper, and clean cardboard",
+    "preparation": "Keep dry and free from food, oil, and other contamination. Flatten cardboard.",
+    "disposal": "Place clean, dry paper in the local paper-recycling stream.",
+    "recycling": "Paper fibres can be pulped and made into recycled paper products.",
+    "impact": "Recycling suitable paper can reduce demand for virgin fibre and landfill waste."
+  },
+  "Glass": {
+    "name": "Glass",
+    "examples": "Glass bottles and jars",
+    "preparation": "Empty and rinse. Handle broken glass carefully and follow local wrapping and collection rules.",
+    "disposal": "Use a glass collection point if available. Do not mix ceramics, mirrors, or heat-resistant glass unless accepted.",
+    "recycling": "Suitable glass is sorted by colour and remelted into new containers or products.",
+    "impact": "Glass can often be recycled repeatedly, but transport and sorting still use energy."
+  },
+  "Metal": {
+    "name": "Metal",
+    "examples": "Aluminium cans, steel tins, and clean scrap metal",
+    "preparation": "Empty containers and check for sharp edges. Keep pressurised or chemical containers out of ordinary recycling.",
+    "disposal": "Use a metal recycling collection or authorised scrap dealer.",
+    "recycling": "Metals are sorted and melted for reuse. Aluminium recycling can save substantial energy compared with primary production.",
+    "impact": "Recycling metal reduces demand for mining and processing new raw materials."
+  },
+  "Organic": {
+    "name": "Organic",
+    "examples": "Fruit and vegetable scraps, coffee grounds, and garden waste",
+    "preparation": "Separate from plastic, glass, and other non-organic materials.",
+    "disposal": "Use a community or home composting system where suitable. Follow local rules for meat, dairy, and cooked food.",
+    "recycling": "Composting turns suitable organic waste into soil amendment; anaerobic digestion can produce biogas.",
+    "impact": "Keeping organic waste out of landfill can reduce methane emissions when managed appropriately."
+  },
+  "E-waste": {
+    "name": "E-waste",
+    "examples": "Phones, computers, chargers, cables, and batteries",
+    "preparation": "Do not dismantle batteries. Back up and erase personal data from devices where possible. Keep batteries separate and prevent short circuits.",
+    "disposal": "Take items to an authorised e-waste collection centre or producer take-back programme. Never put batteries in household bins.",
+    "recycling": "Authorised facilities can recover metals, plastics, and other materials using controlled processes.",
+    "impact": "Formal recycling helps recover valuable materials and reduces risks from unsafe handling of hazardous components."
+  },
+  "Hazardous": {
+    "name": "Hazardous waste",
+    "examples": "Used syringes and needles, paint and solvents, pesticides, aerosol cans, and medicines",
+    "preparation": "Keep items in their original labelled containers and do not mix chemicals. Put needles and other sharps in a rigid, puncture-resistant container with a secure lid.",
+    "disposal": "Never pour chemicals or medicines down the drain or put them in ordinary household bins. Take them to an authorised hazardous-waste collection point or a pharmacy or health-facility take-back service, or follow your municipal authority's instructions.",
+    "recycling": "Most hazardous items cannot go in normal recycling. Authorised facilities treat them, and some materials may be recovered under controlled conditions.",
+    "impact": "Improper disposal can injure waste workers and contaminate soil and water."
+  }
+}
