@@ -1,9 +1,0 @@
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-.env
-assets/uploads/
-models/*.pte
-models/*.bin
-models/*.pth
