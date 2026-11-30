@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMind AI | Smart Waste Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="leaf">♻</span> EcoMind <b>AI</b></a>
+    <span class="tag">SMART WASTE ASSISTANT</span>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">SMALL ACTIONS. BIGGER IMPACT.</p>
+        <h1>Give your waste<br><em>a better next life.</em></h1>
+        <p class="intro">Identify everyday waste, learn how to sort it, and discover more responsible disposal options.</p>
+      </div>
+      <div class="hero-mark">🌱</div>
+    </section>
+
+    <section class="cards">
+      <article class="panel">
+        <div class="panel-heading"><span class="number">01</span><div><h2>Scan an item</h2><p>Upload a clear photo of one waste item.</p></div></div>
+        <form id="scan-form">
+          <label class="upload" for="image-input">
+            <span class="upload-icon">＋</span>
+            <strong>Choose an image</strong>
+            <small>JPG, PNG or WEBP · up to 8 MB</small>
+            <input id="image-input" name="image" type="file" accept="image/png,image/jpeg,image/webp" required>
+          </label>
+          <img id="preview" class="preview hidden" alt="Selected waste item preview">
+          <label class="field-label" for="category">Confirm the waste category (starter mode)</label>
+          <select id="category" name="category">
+            <option value="">Not sure — try filename hint</option>
+            {% for category in categories %}<option value="{{ category }}">{{ category }}</option>{% endfor %}
+          </select>
+          <button type="submit">Analyse waste <span>→</span></button>
+        </form>
+        <div id="scan-result" class="result" aria-live="polite"></div>
+      </article>
+
+      <article class="panel chat-panel">
+        <div class="panel-heading"><span class="number">02</span><div><h2>Ask EcoMind</h2><p>Get practical sorting guidance.</p></div></div>
+        <div class="chat-window" id="chat-window">
+          <div class="bot-message">Hello! 🌿 Tell me what you want to throw away. I can explain how common waste types should be handled.</div>
+        </div>
+        <form id="chat-form">
+          <input id="question" name="question" placeholder="e.g. How do I dispose of an old phone?" required>
+          <button type="submit" class="send">Send ↑</button>
+        </form>
+        <div class="suggestions">
+          <button type="button" class="suggestion">Old batteries</button>
+          <button type="button" class="suggestion">Plastic bottle</button>
+          <button type="button" class="suggestion">Food scraps</button>
+        </div>
+      </article>
+    </section>
+    <footer><span>EcoMind AI · Environment & Climate</span><span>Local demo · AI model integration is the next stage</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
